@@ -1,4 +1,4 @@
-# 📋 Checklist de Perguntas para o Product Owner (PO) e Backend
+# 📋 Checklist de Perguntas para o Product Owner (PO)
 
 
 ## 1. Perguntas para o PO sobre Regras de Negócio e Funcionalidades
