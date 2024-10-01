@@ -1,1 +1,0 @@
-[Perguntas para o P.O.](./Perguntas-para-o-PO.md)
